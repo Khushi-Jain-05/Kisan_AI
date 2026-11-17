@@ -145,7 +145,7 @@ Each checkpoint stores `model_state_dict`, `num_classes`, and `class_names`, whi
 
 ## Acknowledgements
 
-- [PlantVillage dataset](https://www.kaggle.com/datasets/emmarex/plantdisease)
+- [PlantVillage dataset](https://drive.google.com/file/d/13swaJQxnlHShHQbulWQAfvEi0-ihCrtX/view?usp=sharing)
 - [timm](https://github.com/huggingface/pytorch-image-models) for the ViT implementation
 - [Open-Meteo](https://open-meteo.com/) and [OpenStreetMap](https://www.openstreetmap.org/) for free APIs
 
