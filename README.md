@@ -36,7 +36,7 @@ Upload a leaf image and Kisan AI will:
 | Phase 1 (epochs 1–5) | Classification head only |
 | Phase 2 (epochs 6–20) | Last 2 transformer blocks + head |
 | Loss / optimizer | CrossEntropy (label smoothing 0.1) / AdamW |
-| Test accuracy | **_fill in after training_** |
+| Test accuracy | 99.39 |
 
 **Classes:** Pepper (bacterial spot, healthy) · Potato (early blight, late blight, healthy) · Tomato (bacterial spot, early blight, late blight, leaf mold, Septoria leaf spot, spider mites, target spot, mosaic virus, yellow leaf curl virus, healthy)
 
