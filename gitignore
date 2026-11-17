@@ -1,0 +1,43 @@
+# ── Model weights (too big for GitHub: ~330 MB each) ─────
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+
+# ── Dataset ──────────────────────────────────────────────
+PlantVillage/
+PlantVillage.zip
+*.zip
+
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ── Virtual environments ─────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/
+Untitled*.ipynb
+
+# ── Temp / generated files ───────────────────────────────
+temp_leaf.jpg
+training_curves.png
+confusion_matrix.png
+per_class_accuracy.png
+
+# ── Secrets (in case you add API keys later) ─────────────
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# ── Editor / OS ──────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
