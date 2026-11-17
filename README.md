@@ -80,9 +80,7 @@ pip install -r requirements.txt
 
 ### 2. Get the model weights
 
-The `.pth` files are about 330 MB each, which is over GitHub's 100 MB file limit, so they are **not in this repo**.
-
-Download `vit_best.pth` from: **<add your Google Drive / Hugging Face link here>**
+Download `vit_best.pth` 
 
 Place it in the project root, next to `app.py`.
 
