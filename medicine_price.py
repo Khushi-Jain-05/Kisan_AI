@@ -2,7 +2,7 @@ from serpapi import GoogleSearch
 import pandas as pd
 import re
 
-SERPAPI_KEY = "53650350120c7e37296e7dab38c2357040836aefa7ef54b7938fe61321ee5e68"
+SERPAPI_KEY = "SERPAPI_KEY"
 
 def extract_price(text):
     """Extract ₹ price from text"""
